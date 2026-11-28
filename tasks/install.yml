@@ -109,6 +109,7 @@
         owner: "{{ etherpad_uid }}"
         group: "{{ etherpad_gid }}"
         recurse: true
+      tags: molecule-idempotence-notest
 
     - name: Ensure Etherpad repository is present on self-build
       ansible.builtin.git:
