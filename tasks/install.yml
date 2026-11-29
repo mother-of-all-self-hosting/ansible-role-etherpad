@@ -175,5 +175,7 @@
         or etherpad_container_image_pull_result_ansible_module.changed | default(false)
         or etherpad_container_image_pull_result_command.changed | default(false)
         or etherpad_container_image_build_result.changed | default(false)
+        or etherpad_network_creation_result_ansible_module.changed | default(false)
+        or etherpad_network_creation_result_command.changed | default(false)
         or etherpad_systemd_service_result.changed | default(false)
       }}
